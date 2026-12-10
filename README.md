@@ -2,7 +2,7 @@
 
 Interactive floor plans and smart-home estimates for the Evromisto residential complex.
 
-**[🔗 Open the website](https://evromisto.gravity.com.ua/)**
+**[Open the website](https://evromisto.gravity.com.ua/)**
 
 ---
 
