@@ -1,19 +1,19 @@
-# Gravity × Yevromisto
+# Gravity Evromisto
 
-Interactive floor plans and smart-home estimates for the Yevromisto residential complex.
+Interactive floor plans and smart-home estimates for the Evromisto residential complex.
 
-**[🌐 Open the website →](https://evromisto.gravity.com.ua/)**
+**[🔗 Open the website](https://evromisto.gravity.com.ua/)**
 
 ---
 
-## ✨ Features
+## 🏠 Features
 
 - **6 floor plans** from 39 to 87 m² with interactive system markers
 - **4 packages** with side-by-side comparison of content and price
 - **24 PDF estimates** and 12 original Gravity proposals
 - **Custom plan upload** as PDF or image
 
-## 🖼️ Preview
+## 📸 Preview
 
 <table>
   <tr>
@@ -22,15 +22,15 @@ Interactive floor plans and smart-home estimates for the Yevromisto residential 
   </tr>
   <tr>
     <td align="center"><sub>Home screen</sub></td>
-    <td align="center"><sub>Interactive plan · 87 m²</sub></td>
+    <td align="center"><sub>Interactive plan, 87 m²</sub></td>
   </tr>
 </table>
 
-## 🧱 Stack
+## 🛠️ Stack
 
 `HTML` `CSS` `JavaScript` · `Cloudflare Workers` `D1` · `Python`
 
-## 🗂️ Structure
+## 📁 Structure
 
 ```
 dist/      built site
@@ -39,11 +39,17 @@ drizzle/   database migrations
 scripts/   utility scripts
 ```
 
-## 🚀 Getting started
+## ⚡ Getting started
+
+PDF quotes are generated from the site data (`dist/client/data.js`, `dist/client/apartments.js`).
+
+**Requirements:** Node.js, Python 3.10+, and Arial or DejaVu Sans installed (needed for Cyrillic in PDFs).
 
 ```bash
-cp .env.example .env   # fill in the variables
-# add your run command here
+pip install reportlab pypdf
+
+python scripts/build_quotes.py            # build 24 quotes into dist/client/quotes
+python scripts/build_quotes.py --check    # validate existing PDFs against site data
 ```
 
 ---
