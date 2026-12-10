@@ -1,0 +1,38 @@
+@media screen {
+  :root { --site-nav-space: 68px; }
+  .skip-link { position: fixed; top: 8px; left: 12px; z-index: 60; padding: 10px 13px; border-radius: 7px; color: var(--brand-charcoal); background: var(--brand-orange); font-weight: 650; transform: translateY(calc(-100% - 15px)); }
+  .skip-link:focus { transform: none; }
+  #main:focus { outline: none; }
+  .site-header.has-section-nav { position: sticky; top: 0; z-index: 9; box-shadow: 0 4px 16px #15100b1f; }
+  .site-header .site-nav a { position: relative; min-height: 44px; padding-inline: 10px; border-radius: 7px; text-align: center; }
+  .site-header .site-nav a:hover { background: var(--dark-raised); text-decoration: none; }
+  .site-header .site-nav a[aria-current="location"] { color: var(--dark-accent); background: var(--dark-hover); }
+  .site-header .site-nav a[aria-current="location"]::after { position: absolute; right: 9px; bottom: 5px; left: 9px; height: 2px; border-radius: 2px; background: var(--brand-orange); content: ''; }
+  .site-header .site-nav a:focus-visible { outline-offset: -2px; }
+  :is(#main, .apartment-section, .plan-section, .estimate-section, .site-footer, .workspace) { scroll-margin-top: calc(var(--site-nav-space) + 12px); }
+  #plan:focus-visible { outline-offset: 4px; }
+}
+
+@media screen and (max-width: 820px) {
+  :root { --site-nav-space: 49px; }
+  .site-header.has-section-nav { top: calc(-1 * var(--nav-hidden-top, 0px)); }
+  .site-header.has-section-nav:has(.brand:focus-visible, .consultation-button:focus-visible) { top: 0; }
+  .site-header .site-nav a { padding-inline: 2px; }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .site-header .site-nav a[aria-current="location"]::after {
+    transform-origin: left center;
+    animation: section-indicator-enter 180ms cubic-bezier(.2,.75,.3,1);
+  }
+  @keyframes section-indicator-enter {
+    from { opacity: .45; transform: scaleX(.4); }
+    to { opacity: 1; transform: scaleX(1); }
+  }
+}
+
+@media (forced-colors: active) {
+  .site-header .site-nav a[aria-current="location"] { text-decoration: underline; }
+}
+
+@media print { .skip-link { display: none; } }

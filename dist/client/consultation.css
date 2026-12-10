@@ -1,0 +1,146 @@
+html.consultation-dialog-open { overflow: hidden; }
+
+.consultation-dialog {
+  width: min(100% - 24px, 440px);
+  max-width: none;
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--brand-edge);
+  border-radius: 16px;
+  background: var(--white);
+  color: var(--ink);
+  box-shadow: 0 24px 64px #21160e47;
+}
+
+.consultation-dialog::backdrop { background: #1a1513bf; }
+
+.consultation-dialog__panel {
+  display: grid;
+  gap: 16px;
+  padding: clamp(16px, 5vw, 24px);
+}
+
+.consultation-dialog__header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.consultation-dialog__header h2 {
+  font-size: clamp(1.3rem, 5vw, 1.65rem);
+  letter-spacing: -.035em;
+  line-height: 1.18;
+}
+
+.consultation-dialog__header p {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: .94rem;
+  line-height: 1.45;
+}
+
+.consultation-dialog__close {
+  display: grid;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.consultation-dialog__close:hover {
+  background: var(--brand-tint);
+  border-color: var(--brand-edge);
+}
+
+.consultation-form {
+  display: grid;
+  gap: 12px;
+}
+
+.consultation-form__field {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.consultation-form__field input {
+  min-width: 0;
+  min-height: 46px;
+  padding: 8px 11px;
+  border: 1px solid var(--border-strong);
+  border-radius: 9px;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.consultation-form__field input::placeholder { color: var(--muted); }
+.consultation-form__field input[aria-invalid="true"] { border-color: #902b20; }
+.consultation-form__field-error { color: #902b20; font-size: .875rem; font-weight: 500; }
+.consultation-form__field-error:empty { display: none; }
+
+.consultation-form__submit {
+  min-height: 46px;
+  margin-top: 4px;
+  border-color: var(--brand-orange);
+  background: var(--brand-orange);
+  color: var(--brand-charcoal);
+}
+
+.consultation-form__submit:hover {
+  border-color: var(--brand-orange-hover);
+  background: var(--brand-orange-hover);
+}
+
+.consultation-form__submit[aria-disabled="true"] {
+  border-color: var(--brand-edge);
+  background: var(--brand-tint);
+  cursor: progress;
+}
+
+.consultation-dialog__status {
+  border-radius: 9px;
+  font-size: .94rem;
+  line-height: 1.45;
+}
+
+.consultation-dialog__status:empty {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.consultation-dialog__status[data-state="pending"] { color: var(--muted); }
+.consultation-dialog__status[data-state="error"] { color: #902b20; }
+.consultation-dialog__status[data-state="success"] {
+  padding: 12px;
+  background: var(--brand-wash);
+  color: var(--brand-accent-hover);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .consultation-dialog[open] { animation: consultation-enter .16s ease-out; }
+  @keyframes consultation-enter {
+    from { opacity: 0; transform: translateY(4px); }
+  }
+}
+
+@media print {
+  .consultation-dialog, .consultation-dialog::backdrop { display: none !important; }
+}

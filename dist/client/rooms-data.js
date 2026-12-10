@@ -1,0 +1,48 @@
+const planRooms = {
+  "39": [
+    { id: "living", name: "Вітальня", area: 14.07, x: 26, y: 65.5 },
+    { id: "kitchen", name: "Кухня", area: 12.41, x: 73, y: 68 },
+    { id: "hall", name: "Передпокій", area: 6, x: 56, y: 21.5 },
+    { id: "bathroom", name: "Санвузол", area: 4.22, x: 18, y: 20.5 },
+    { id: "wardrobe", name: "Гардероб", area: 2.32, x: 87.2, y: 20 },
+  ],
+  "40-5": [
+    { id: "living", name: "Вітальня", area: 16, x: 75, y: 34.8 },
+    { id: "kitchen", name: "Кухня", area: 14.6, x: 32, y: 28.4 },
+    { id: "hall", name: "Передпокій", area: 3, x: 50.3, y: 77.4 },
+    { id: "bathroom", name: "Санвузол", area: 4.08, x: 18, y: 71.5 },
+    { id: "wardrobe", name: "Гардероб", area: 2.72, x: 83, y: 76.4 },
+  ],
+  "41-5": [
+    { id: "living", name: "Вітальня", area: 14.01, x: 29, y: 25.8 },
+    { id: "kitchen", name: "Кухня", area: 13.35, x: 29, y: 70.8 },
+    { id: "hall", name: "Передпокій", area: 9.29, x: 68.6, y: 71.9 },
+    { id: "bathroom", name: "Санвузол", area: 4.66, x: 68.7, y: 19.6 },
+  ],
+  "59": [
+    { id: "living", name: "Вітальня", area: 16.23, x: 75.2, y: 18.9 },
+    { id: "kitchen", name: "Кухня", area: 15.6, x: 34, y: 82 },
+    { id: "bedroom", name: "Спальня", area: 14.09, x: 81.6, y: 82.2 },
+    { id: "hall", name: "Передпокій", area: 7, x: 41.3, y: 59 },
+    { id: "bathroom-small", name: "Малий санвузол", area: 1.87, x: 83, y: 45.2 },
+    { id: "bathroom-large", name: "Великий санвузол", area: 3.87, x: 82.5, y: 58.7 },
+  ],
+  "64-5": [
+    { id: "living", name: "Вітальня", area: 17, x: 22.4, y: 80.9 },
+    { id: "kitchen", name: "Кухня", area: 18, x: 69.5, y: 81.5 },
+    { id: "bedroom", name: "Спальня", area: 16.6, x: 23.7, y: 21.7 },
+    { id: "hall", name: "Передпокій", area: 7.01, x: 50.8, y: 58.7 },
+    { id: "bathroom-small", name: "Малий санвузол", area: 1.9, x: 15.4, y: 45.5 },
+    { id: "bathroom-large", name: "Великий санвузол", area: 3.85, x: 15.4, y: 59 },
+  ],
+  "87": [
+    { id: "living", name: "Вітальня", area: 17.19, x: 49, y: 84.5 },
+    { id: "kitchen", name: "Кухня", area: 18.5, x: 19, y: 81.5 },
+    { id: "bedroom-1", name: "Спальня 1", area: 14.89, x: 85.5, y: 17 },
+    { id: "bedroom-2", name: "Спальня 2", area: 16.31, x: 84, y: 82.8 },
+    { id: "hall", name: "Передпокій", area: 12.03, x: 66.7, y: 61 },
+    { id: "bathroom-small", name: "Малий санвузол", area: 1.72, x: 90.8, y: 45.8 },
+    { id: "bathroom-large", name: "Великий санвузол", area: 3.85, x: 90.8, y: 59.4 },
+    { id: "wardrobe", name: "Гардероб", area: 2.08, x: 90, y: 35 },
+  ],
+};

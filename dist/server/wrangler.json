@@ -1,0 +1,16 @@
+{
+  "name": "evromisto-smart-apartment",
+  "main": "index.js",
+  "compatibility_date": "2026-12-04",
+  "assets": {
+    "directory": "../client",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "site-creator-d1",
+      "database_id": "00000000-0000-4000-8000-000000000000"
+    }
+  ]
+}

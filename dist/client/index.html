@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Розумний дім Gravity у ЖК Євромісто. Інтерактивні плани, відео про системи й оригінальні кошториси.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#202020">
+  <title>Розумна квартира · Gravity × Evromisto</title>
+  <link rel="stylesheet" href="styles.css?v=16">
+  <link rel="stylesheet" href="comparison.css?v=6">
+  <link rel="stylesheet" href="rooms.css?v=2">
+  <link rel="stylesheet" href="specialty-controls.css?v=3">
+  <link rel="stylesheet" href="site-intro.css?v=8">
+  <link rel="stylesheet" href="system-videos.css?v=3">
+  <link rel="stylesheet" href="section-navigation.css?v=6">
+  <link rel="stylesheet" href="control-polish.css?v=2">
+  <link rel="stylesheet" href="plan-tier-menu.css?v=5">
+  <link rel="stylesheet" href="upload-dialog.css?v=4">
+  <link rel="stylesheet" href="consultation.css?v=1">
+  <link rel="icon" href="assets/gravity-mark.png?v=2" type="image/png" sizes="192x192">
+  <script src="data.js?v=3" defer></script>
+  <script src="specialty-controls.js" defer></script>
+  <script src="apartments.js" defer></script>
+  <script src="rooms-data.js" defer></script>
+  <script src="comparison.js?v=5" defer></script>
+  <script src="rooms.js?v=2" defer></script>
+  <script src="plan-navigation.js?v=2" defer></script>
+  <script src="section-navigation.js?v=2" defer></script>
+  <script src="plan-tier-menu.js?v=4" defer></script>
+  <script src="plan-upload.js?v=2" defer></script>
+  <script src="system-videos.js?v=3" defer></script>
+  <script src="original-quotes.js?v=2" defer></script>
+  <script src="app.js?v=15" defer></script>
+  <script src="hero-video.js?v=1" defer></script>
+  <script src="consultation.js?v=1" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="shell topbar">
+      <a class="brand" href="#top" aria-label="Gravity та Evromisto, на початок">
+        <img class="gravity-logo" src="assets/gravity-logo.png" width="521" height="128" alt="Gravity">
+        <span class="brand-divider" aria-hidden="true"></span><span class="partner">EVROMISTO</span>
+      </a>
+      <nav class="site-nav" aria-label="Розділи">
+        <a href="#apartments">Квартири</a><a href="#plan">План</a><a href="#estimate">Кошторис</a><a href="#contacts">Контакти</a>
+      </nav>
+      <a class="button consultation-button" href="#contacts">Отримати консультацію</a>
+      <input type="file" id="plan-file" accept="image/png,image/jpeg,image/webp,image/gif,application/pdf,.pdf,.jpg,.jpeg,.png,.webp,.gif" hidden>
+    </div>
+  </header>
+
+  <main class="shell" id="main" tabindex="-1">
+    <section class="intro" aria-labelledby="title">
+      <div class="showcase-picture" aria-hidden="true">
+        <img class="showcase-picture__photo" src="assets/gravity-interior.webp" width="645" height="870" alt="" fetchpriority="high" decoding="async">
+        <video class="showcase-picture__video" data-src="assets/gravity-hero.mp4" muted playsinline preload="none"></video>
+      </div>
+      <div class="intro-copy">
+        <div class="property"><span class="property-line" aria-hidden="true"></span> ЖК «Євромісто» · вул. Щастя</div>
+        <h1 id="title" tabindex="-1">Розумна квартира<span>.</span></h1>
+        <p>Спробуйте керування світлом і кліматом, перевірте датчики безпеки та перегляньте кошторис своєї квартири.</p>
+        <div class="intro-actions">
+          <a class="button intro-primary" href="#apartments">Обрати квартиру</a>
+        </div>
+      </div>
+      <a class="apartment-summary" href="#estimate">
+        <span id="intro-selected">39 м² · 1 кімната</span>
+        <span class="starting-label">Кошторис систем</span>
+        <strong class="starting-price" id="starting-price">Від 6 100 €</strong>
+      </a>
+    </section>
+
+    <section class="intro-benefits" aria-labelledby="intro-benefits-title">
+      <h2 id="intro-benefits-title">Що дає розумний дім</h2>
+      <ul class="intro-benefits__list" role="list">
+        <li class="intro-benefits__item">
+          <img src="assets/gravity-climate.webp" width="520" height="367" alt="Візуалізація керування кліматом і світлом із телефона" loading="lazy" decoding="async">
+          <h3>Комфорт щодня</h3>
+          <p>Налаштуйте клімат, світло й штори під свій ритм. Сценарій «Пішли» вимикає світло й переводить клімат в економний режим.</p>
+        </li>
+        <li class="intro-benefits__item">
+          <img src="assets/gravity-security.webp" width="503" height="420" alt="Візуалізація зон захисту квартири" loading="lazy" decoding="async">
+          <h3>Безпека квартири</h3>
+          <p>Сигналізація, контроль доступу і датчики диму й води. У разі протікання система може автоматично перекрити воду.</p>
+        </li>
+        <li class="intro-benefits__item">
+          <img src="assets/gravity-power.webp" width="229" height="420" alt="Електрощит Gravity" loading="lazy" decoding="async">
+          <h3>Електропостачання</h3>
+          <p>Перевірений електрощит захищає проводку й техніку. У відповідних пакетах можна передбачити резервне живлення.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="apartment-section" id="apartments" aria-labelledby="apartment-heading">
+      <h2 id="apartment-heading" tabindex="-1">Оберіть планування</h2>
+      <div class="apartment-controls" id="apartment-controls" role="radiogroup" aria-labelledby="apartment-heading"></div>
+      <a class="button available-plan" id="available-plan" href="#plan">Відкрити план · 39 м²</a>
+      <noscript><p>Увімкніть JavaScript, щоб перемикати квартири й комплектації.</p></noscript>
+    </section>
+
+    <section class="plan-section" id="plan" aria-label="Інтерактивний план квартири" tabindex="-1">
+      <div class="workspace-toolbar">
+        <div class="field-control layer-control">
+          <span id="package-label">На плані</span>
+          <div class="segmented" role="group" aria-labelledby="package-label" id="package-controls">
+            <button type="button" data-package="all" aria-pressed="true">Загальний</button>
+            <button type="button" data-package="smart" aria-pressed="false">Розумний дім</button>
+            <button type="button" data-package="security" aria-pressed="false">Електрика та безпека</button>
+          </div>
+        </div>
+        <button type="button" class="button plan-upload-shortcut" id="plan-upload-shortcut" aria-haspopup="dialog" aria-label="Свій план. Завантажити файл">
+          <span class="plan-upload-shortcut__symbol" aria-hidden="true"></span>Свій план
+        </button>
+      </div>
+
+      <div class="workspace" id="workspace">
+        <div class="viewer">
+          <div class="viewer-header">
+            <div class="viewer-heading"><h2 id="viewer-title">План квартири · 39 м²</h2><p id="viewer-caption">Оберіть точку на плані</p></div>
+            <div class="viewer-tier" id="viewer-tier"><div id="plan-tier"></div></div>
+            <div class="viewer-tools">
+              <button type="button" class="button frame-button" id="expand-plan" aria-label="Розгорнути план" aria-expanded="false" aria-controls="plan-dialog"><span class="plan-action-full">Розгорнути план</span><span class="plan-action-short">Розгорнути</span></button>
+              <a class="button estimate-shortcut" href="#estimate">Кошторис <span aria-hidden="true">↓</span></a>
+              <a class="button" id="open-pdf" target="_blank" rel="noopener" hidden>Відкрити PDF <span aria-hidden="true">↗</span></a>
+              <button type="button" class="button restore-button" id="restore" hidden>Повернути план квартири</button>
+            </div>
+          </div>
+          <div class="viewer-stage">
+            <div id="plan-scroll" class="plan-scroll" role="region" aria-label="Зображення плану" aria-describedby="plan-keyboard" aria-busy="true" tabindex="0">
+              <div class="drawing image-pending" id="drawing">
+                <img id="plan-image" alt="План квартири" draggable="false" fetchpriority="high">
+                <div id="plan-effects" class="plan-effects" aria-hidden="true"></div>
+                <div id="hotspots" class="hotspots" role="group" aria-label="Точки керування"></div>
+                <div id="room-shading" class="room-shading" aria-hidden="true" hidden><span id="room-highlight" class="room-highlight" hidden></span></div>
+                <div id="room-markers" class="hotspots" role="group" aria-label="Вибір кімнати на плані" hidden></div>
+              </div>
+              <iframe id="pdf-preview" title="Завантажений PDF-план" hidden></iframe>
+            </div>
+            <div class="plan-loading" id="plan-loading">
+              <p id="plan-loading-status" role="status">Завантажуємо креслення…</p>
+              <button type="button" class="button" id="retry-plan" hidden>Повторити</button>
+            </div>
+            <div class="room-readout" id="room-readout" role="status" hidden></div>
+            <p class="sr-only" id="plan-keyboard">Плюс і мінус змінюють масштаб, нуль повертає до 100%. На збільшеному плані стрілки переміщують креслення.</p>
+            <button type="button" class="plan-overview" id="plan-overview" aria-label="Огляд плану. Перейти до центру" title="Натисніть на ділянку, щоб перейти до неї" hidden>
+              <span class="overview-sheet" id="overview-sheet" aria-hidden="true">
+                <img id="overview-image" alt="" draggable="false">
+                <span class="overview-viewport" id="overview-viewport"></span>
+              </span>
+            </button>
+          </div>
+          <div class="viewer-footer">
+            <div id="viewer-note"><span class="demo-dot" aria-hidden="true"></span><span id="viewer-indicator" role="status">Інтерактивний план</span></div>
+            <div class="plan-actions" id="plan-actions">
+              <button type="button" class="plan-mark-toggle" id="plan-marks" aria-pressed="true" aria-controls="hotspots room-markers room-shading plan-effects">
+                <span class="plan-mark-toggle__symbol" aria-hidden="true"></span>Позначки
+              </button>
+              <div class="zoom-controls" role="group" aria-label="Масштаб плану">
+                <button type="button" id="zoom-out" aria-label="Зменшити масштаб" disabled>−</button>
+                <button type="button" id="zoom-reset" aria-label="Повернути початковий масштаб" disabled>100%</button>
+                <button type="button" id="zoom-in" aria-label="Збільшити масштаб" disabled>+</button>
+              </div>
+            </div>
+          </div>
+          <div class="device-dock" id="device-dock" hidden></div>
+          <p class="file-status" id="file-status" role="status" hidden></p>
+        </div>
+
+        <aside class="console" aria-labelledby="console-title" id="console">
+          <div class="console-heading"><h2 id="console-title">Системи квартири</h2><p id="console-caption">Виберіть систему</p></div>
+          <div class="console-content" id="console-content">
+            <div class="device-detail" id="device-detail"></div>
+            <div class="system-list-caption">
+              <p id="device-count" role="status"></p>
+            </div>
+            <div class="device-list" id="devices" role="group" aria-label="Системи на плані"></div>
+          </div>
+          <div class="room-roster" id="room-roster" hidden>
+            <p>Площі за підписами на кресленні.</p>
+            <div class="room-list" id="room-list" role="group" aria-label="Кімнати обраної квартири"></div>
+          </div>
+          <div class="upload-info" id="upload-info" hidden>
+            <p>Власний файл відкрито для перегляду. Точки керування й кошторис зібрано для обраної квартири.</p>
+            <button class="button" id="replace-upload" type="button" aria-haspopup="dialog">Обрати інший файл</button>
+          </div>
+        </aside>
+      </div>
+      <dialog class="plan-dialog" id="plan-dialog" aria-labelledby="expanded-plan-title">
+        <div class="plan-dialog__bar">
+          <h2 id="expanded-plan-title">Перегляд плану</h2>
+          <button class="button plan-dialog__close" id="close-expanded-plan" type="button">Згорнути план</button>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="estimate-section" id="estimate" aria-labelledby="estimate-title">
+      <div class="estimate-header">
+        <div><h2 id="estimate-title" tabindex="-1">Кошторис</h2><p id="estimate-caption">Однокімнатна квартира · 39 м²</p></div>
+        <div class="estimate-summary">
+          <div class="estimate-total"><span id="estimate-total-label">Разом за обраним пакетом</span><strong id="estimate-total" aria-live="polite"></strong></div>
+          <a class="text-link estimate-originals-jump" href="#estimate-originals">Оригінали у PDF</a>
+        </div>
+      </div>
+      <div class="segmented tiers" role="group" aria-label="Комплектація" id="tier-controls"></div>
+      <div class="cost-distribution" id="cost-distribution" aria-hidden="true"></div>
+      <div class="estimate-breakdown" id="estimate-breakdown"></div>
+      <div id="package-comparison"></div>
+      <div class="estimate-detail" id="estimate-detail"></div>
+      <div class="estimate-detail print-detail" id="estimate-print"></div>
+      <section class="estimate-actions" id="estimate-originals" aria-labelledby="estimate-originals-title" tabindex="-1">
+        <div class="estimate-originals-copy">
+          <h3 id="estimate-originals-title">Оригінальні пропозиції Gravity</h3>
+          <p class="estimate-download-note" id="estimate-download-note">Квартира <span id="estimate-download-area">39 м²</span>. Кожен PDF містить усі комплектації.</p>
+        </div>
+        <button class="button quote-download" id="download-estimate" type="button" aria-describedby="estimate-download-note">Завантажити ZIP із двома PDF</button>
+        <div class="estimate-source-links" role="group" aria-label="Оригінальні PDF окремо">
+          <a class="text-link" id="download-smart-home" href="proposals/39-smart-home.pdf" download>Розумний дім · PDF</a>
+          <a class="text-link" id="download-electric-security" href="proposals/39-electric-security.pdf" download>Електрика та безпека · PDF</a>
+        </div>
+        <p id="estimate-message" role="status"></p>
+      </section>
+      <p class="estimate-note">Суми взято з вихідних кошторисів Gravity. Кабелізацію та обладнання, яким керує клімат-контроль, оцінюють окремо.</p>
+    </section>
+  </main>
+
+  <dialog id="upload-dialog" class="upload-dialog" aria-labelledby="upload-dialog-title">
+    <div class="upload-dialog__panel">
+      <header class="upload-dialog__header">
+        <div><h2 id="upload-dialog-title">Завантажити план</h2><p>Файл відкриється в цьому браузері й залишиться на вашому пристрої.</p></div>
+        <button class="upload-dialog__close" id="close-upload" type="button" aria-label="Закрити">×</button>
+      </header>
+      <div class="upload-dialog__drop" id="upload-drop">
+        <div class="upload-dialog__symbol" aria-hidden="true"></div>
+        <p class="upload-dialog__drag-text">Перетягніть один файл сюди</p>
+        <span>PDF, JPG, PNG, WebP або GIF</span>
+        <button class="button upload-dialog__choose" id="choose-plan" type="button">Обрати файл</button>
+      </div>
+      <p class="upload-dialog__status" id="upload-dialog-status" role="status" hidden></p>
+    </div>
+  </dialog>
+
+  <dialog class="consultation-dialog" id="consultation-dialog" aria-labelledby="consultation-title" aria-describedby="consultation-description">
+    <div class="consultation-dialog__panel">
+      <header class="consultation-dialog__header">
+        <div>
+          <h2 id="consultation-title">Отримати консультацію</h2>
+          <p id="consultation-description">Команда Gravity зателефонує, щоб обговорити вашу квартиру.</p>
+        </div>
+        <button class="consultation-dialog__close" id="consultation-close" type="button" aria-label="Закрити форму">×</button>
+      </header>
+      <form class="consultation-form" id="consultation-form" action="/api/consultation" method="post" novalidate>
+        <div class="consultation-form__field">
+          <label for="consultation-name">Ім’я</label>
+          <input id="consultation-name" name="name" type="text" autocomplete="name" maxlength="80" aria-describedby="consultation-name-error" required autofocus>
+          <span class="consultation-form__field-error" id="consultation-name-error"></span>
+        </div>
+        <div class="consultation-form__field">
+          <label for="consultation-phone">Номер телефону</label>
+          <input id="consultation-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="32" placeholder="+380" aria-describedby="consultation-phone-error" required>
+          <span class="consultation-form__field-error" id="consultation-phone-error"></span>
+        </div>
+        <button class="button consultation-form__submit" type="submit">Надіслати заявку</button>
+      </form>
+      <p class="consultation-dialog__status" id="consultation-status" role="status" tabindex="-1"></p>
+    </div>
+  </dialog>
+
+  <footer class="site-footer" id="contacts" aria-labelledby="contacts-title">
+    <div class="shell footer-inner">
+      <div class="footer-intro">
+        <img class="gravity-logo" src="assets/gravity-logo.png" width="521" height="128" alt="Gravity">
+        <h2 id="contacts-title" tabindex="-1">Обговорімо вашу квартиру</h2>
+        <p>Залиште заявку, щоб обговорити комплектацію з командою Gravity.</p>
+        <a class="button consultation-button" href="tel:+380674667333">Отримати консультацію</a>
+      </div>
+      <div class="footer-contacts">
+        <h3>Контакти Gravity</h3>
+        <a href="tel:+380674667333">+38 067 466 73 33</a>
+        <a href="mailto:info@gravity.com.ua">info@gravity.com.ua</a>
+        <div class="footer-socials" role="group" aria-label="Gravity у соцмережах">
+          <a href="https://www.facebook.com/gravity.com.ua/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.youtube.com/@gravity_smarthome" target="_blank" rel="noopener">YouTube</a>
+        </div>
+        <a class="footer-top" href="#top">До початку <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

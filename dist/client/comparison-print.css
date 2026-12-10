@@ -1,0 +1,68 @@
+.comparison-print { display: none; }
+
+@media print {
+  body.printing-comparison .estimate-section { display: none !important; }
+
+  body.printing-comparison .comparison-print {
+    display: block;
+    padding-top: 6mm;
+    color: #202b24;
+    break-inside: avoid;
+  }
+
+  .comparison-print__heading { margin-bottom: 5mm; }
+  .comparison-print__property { margin: 0 0 2mm; color: #344e3d; font-size: 9pt; font-weight: 650; }
+  .comparison-print__heading h2 { margin: 0 0 2mm; font-size: 24pt; font-weight: 740; line-height: 1.06; letter-spacing: -.045em; }
+  .comparison-print__tier { margin: 0; color: #354b3d; font-size: 11pt; line-height: 1.3; }
+
+  .comparison-print__table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    color: #202b24;
+    font-size: 9.4pt;
+    line-height: 1.3;
+    font-variant-numeric: tabular-nums;
+    break-inside: avoid;
+  }
+
+  .comparison-print__table :is(th, td) {
+    padding: 2.6mm 2.8mm;
+    border: .25mm solid #aebbb0;
+    vertical-align: middle;
+  }
+
+  .comparison-print__table tr { break-inside: avoid; }
+  .comparison-print__table th:first-child { width: 28%; text-align: left; }
+  .comparison-print__table th[scope='row'] { font-weight: 650; }
+  .comparison-print__table td, .comparison-print__table th:not(:first-child) { text-align: right; }
+  .comparison-print__table thead th { background: #edf4eb; }
+  .comparison-print__table thead th strong { display: block; font-size: 12pt; }
+  .comparison-print__table thead th span { display: block; margin-top: .5mm; color: #43594b; font-size: 8.7pt; font-weight: 500; }
+  .comparison-print__table :is(tfoot, tbody) td { white-space: nowrap; }
+  .comparison-print__table .comparison-print__plans td { text-align: center; }
+
+  .comparison-print__plan {
+    display: block;
+    width: 100%;
+    height: 31mm;
+    object-fit: contain;
+    margin: 0 auto;
+  }
+
+  .comparison-print__total :is(th, td) { border-top: .5mm solid #4d6856; background: #edf4eb; font-size: 10.6pt; font-weight: 740; }
+  .comparison-print__delta :is(th, td) { color: #415448; font-size: 8.6pt; }
+
+  .comparison-print__notes {
+    margin-top: 4mm;
+    padding-top: 3mm;
+    border-top: .25mm solid #aebbb0;
+    color: #3b4d42;
+    font-size: 8.7pt;
+    line-height: 1.4;
+    break-inside: avoid;
+  }
+
+  .comparison-print__notes p { margin: 0; }
+  .comparison-print__notes p + p { margin-top: 1mm; }
+}
