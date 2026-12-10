@@ -1,37 +1,54 @@
-<div align="center">
+# Gravity × Yevromisto
 
-# Gravity × Євромісто
+Interactive floor plans and smart-home estimates for the Yevromisto residential complex.
 
-Інтерактивний план і кошторис розумного дому, електрики та безпеки для квартир ЖК «Євромісто».
-
-[**Відкрити сайт ↗**](https://evromisto.gravity.com.ua/)
-
-</div>
+**[🌐 Open the website →](https://evromisto.gravity.com.ua/)**
 
 ---
 
-## Можливості
+## ✨ Features
 
-- **6 планувань** від 39 до 87 м² з інтерактивними позначками систем.
-- **4 комплектації** з порівнянням складу й вартості.
-- **24 PDF-кошториси** та 12 оригінальних пропозицій Gravity.
-- **Власний план квартири** можна завантажити як PDF або зображення.
+- **6 floor plans** from 39 to 87 m² with interactive system markers
+- **4 packages** with side-by-side comparison of content and price
+- **24 PDF estimates** and 12 original Gravity proposals
+- **Custom plan upload** as PDF or image
 
-## Стек
+## 🖼️ Preview
+
+<table>
+  <tr>
+    <td><img src="docs/evromisto-home.jpg" alt="Home screen"></td>
+    <td><img src="docs/evromisto-plan.jpg" alt="Interactive 87 m² floor plan"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Home screen</sub></td>
+    <td align="center"><sub>Interactive plan · 87 m²</sub></td>
+  </tr>
+</table>
+
+## 🧱 Stack
 
 `HTML` `CSS` `JavaScript` · `Cloudflare Workers` `D1` · `Python`
 
+## 🗂️ Structure
+
+```
+dist/      built site
+docs/      screenshots
+drizzle/   database migrations
+scripts/   utility scripts
+```
+
+## 🚀 Getting started
+
+```bash
+cp .env.example .env   # fill in the variables
+# add your run command here
+```
+
 ---
 
-## Скриншоти
-
-[![Головний екран сайту Gravity × Євромісто](docs/evromisto-home.jpg)](https://evromisto.gravity.com.ua/)
-
-[![Інтерактивний план квартири 87 м²](docs/evromisto-plan.jpg)](https://evromisto.gravity.com.ua/?apartment=87#plan)
-
----
-
-## Contact
+## 📬 Contact
 
 - **Email:** [bakalejkoandrij@gmail.com](mailto:bakalejkoandrij@gmail.com)
 - **LinkedIn:** [linkedin.com/in/andrii-bakaleiko](https://linkedin.com/in/andrii-bakaleiko)
@@ -39,6 +56,4 @@
 
 ---
 
-<div align="center">
-  <b>made by <a href="https://github.com/bqquiet">bqquiet</a></b>
-</div>
+<p align="center"><b>made by <a href="https://github.com/bqquiet">bqquiet</a></b></p>
