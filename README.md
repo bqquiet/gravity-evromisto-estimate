@@ -10,36 +10,28 @@
 
 ---
 
-## ✨ Можливості
+## Можливості
 
-- **6 інтерактивних планувань** від 39 до 87 м² з позначками освітлення, клімату й безпеки.
-- **4 комплектації** з порівнянням за складом і вартістю.
-- **24 PDF-кошториси та 12 оригінальних пропозицій Gravity** для завантаження.
+- **6 планувань** від 39 до 87 м² з інтерактивними позначками систем.
+- **4 комплектації** з порівнянням складу й вартості.
+- **24 PDF-кошториси** та 12 оригінальних пропозицій Gravity.
 - **Власний план квартири** можна завантажити як PDF або зображення.
 
----
+## Стек
 
-## 🛠 Стек
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Vanilla JavaScript](https://img.shields.io/badge/Vanilla_JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Cloudflare Workers та D1](https://img.shields.io/badge/Cloudflare_Workers_%2B_D1-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+`HTML` `CSS` `JavaScript` · `Cloudflare Workers` `D1` · `Python`
 
 ---
 
 ## Скриншоти
 
-[![Інтерактивний план квартири на десктопі](docs/evromisto-preview.png)](https://evromisto.gravity.com.ua/#plan)
+[![Головний екран сайту Gravity × Євромісто](docs/evromisto-home.jpg)](https://evromisto.gravity.com.ua/)
 
-| План на телефоні | PDF-кошторис |
-| :---: | :---: |
-| <a href="https://evromisto.gravity.com.ua/#plan"><img src="docs/evromisto-mobile.png" width="196" alt="Інтерактивний план на телефоні"></a> | <a href="https://evromisto.gravity.com.ua/quotes/evromisto-39-1.pdf"><img src="docs/evromisto-quote.png" width="300" alt="Приклад PDF-кошторису для квартири 39 м²"></a> |
+[![Інтерактивний план квартири 87 м²](docs/evromisto-plan.jpg)](https://evromisto.gravity.com.ua/?apartment=87#plan)
 
 ---
 
-# 📫 Contact
+## Contact
 
 - **Email:** [bakalejkoandrij@gmail.com](mailto:bakalejkoandrij@gmail.com)
 - **LinkedIn:** [linkedin.com/in/andrii-bakaleiko](https://linkedin.com/in/andrii-bakaleiko)
